@@ -33,12 +33,9 @@ A major project demonstrating vehicle dashboard functions with three ARM7 LPC212
 ## Software
 - Embedded C
 
-## Demo
-Add your video link or photos here.
-
 ## Author
-**Dhivakar S**  
-Vector Institute, Chennai | Vector ID: V26CE1S5  
+**Praveen S**  
+Vector Institute, Chennai | Vector ID: V26CE1P1  
 Course: Embedded System
 Wiper movement demonstration using a servo motor
 Dashboard status shown on a 20×4 LCD
